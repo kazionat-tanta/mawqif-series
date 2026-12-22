@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مواقف — سلسلة قصيرة | أحمد سلامه</title>
+<meta name="description" content="مواقف من التاريخ الإسلامي، في دقيقة. سلسلة قصيرة من إعداد أحمد سلامه.">
+<meta name="theme-color" content="#efe7d6">
+<meta property="og:type" content="website">
+<meta property="og:title" content="مواقف — سلسلة قصيرة | أحمد سلامه">
+<meta property="og:description" content="مواقف من التاريخ الإسلامي، في دقيقة.">
+<meta property="og:url" content="https://kazionat-tanta.github.io/mawqif-series/">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Aref+Ruqaa:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#efe7d6;
+    --paper-2:#f6f0e2;
+    --ink:#1f1b16;
+    --ink-soft:#4b4335;
+    --muted:#7d7261;
+    --gold:#a4802f;
+    --gold-soft:#c2a463;
+    --line:rgba(31,27,22,.14);
+    --line-soft:rgba(31,27,22,.08);
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  body{
+    background:
+      radial-gradient(90% 40% at 50% 0%, #fbf6ea, transparent 65%),
+      radial-gradient(70% 45% at 100% 100%, rgba(164,128,47,.10), transparent 70%),
+      var(--paper);
+    color:var(--ink);
+    font-family:"Amiri",Georgia,"Times New Roman",serif;
+    line-height:1.85;
+    min-height:100vh;
+    padding:0 18px 46px;
+    overflow-x:hidden;
+  }
+  body::before{
+    content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.5;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.30'/%3E%3C/svg%3E");
+    mix-blend-mode:multiply;
+  }
+  .wrap{max-width:520px;margin:0 auto;position:relative;z-index:1}
+
+  /* header */
+  header{text-align:center;padding:46px 0 4px}
+  .orn{color:var(--gold);font-size:12px;letter-spacing:.5em;margin-bottom:14px;opacity:.85}
+  h1{
+    font-family:"Aref Ruqaa",serif;font-weight:700;
+    font-size:clamp(44px,14vw,62px);line-height:1.2;margin:0;color:var(--ink);
+  }
+  .author{font-size:14.5px;color:var(--ink-soft);margin:6px 0 0;letter-spacing:.01em}
+  .rule{margin:22px auto 0;width:100%;max-width:280px;position:relative;height:9px}
+  .rule::before{content:"";position:absolute;top:0;right:0;left:0;height:1px;background:linear-gradient(90deg,transparent,var(--gold) 18%,var(--gold) 82%,transparent)}
+  .rule::after{content:"";position:absolute;top:5px;right:12%;left:12%;height:1px;background:linear-gradient(90deg,transparent,var(--gold-soft) 20%,var(--gold-soft) 80%,transparent);opacity:.7}
+  .tagline{margin:20px 0 0;font-size:15.5px;color:var(--ink-soft)}
+  .tagline b{color:var(--gold);font-weight:700}
+
+  /* episode cards */
+  .ep{scroll-margin-top:14px;
+    margin-top:22px;background:linear-gradient(180deg,var(--paper-2),rgba(255,255,255,.25));
+    border:1px solid var(--line);border-radius:3px;position:relative;
+    padding:16px 18px 15px 18px;
+    box-shadow:0 12px 26px -22px rgba(31,27,22,.55);
+  }
+  .ep::before{content:"";position:absolute;top:0;bottom:0;right:0;width:3px;background:linear-gradient(180deg,var(--gold),rgba(164,128,47,.25))}
+  .ep-top{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+  .num{
+    font-family:"Aref Ruqaa",serif;font-size:15px;color:var(--gold);
+    border:1px solid rgba(164,128,47,.45);border-radius:50%;
+    width:30px;height:30px;display:inline-flex;align-items:center;justify-content:center;
+    line-height:1;flex:0 0 auto;position:relative;top:2px;
+  }
+  .ep h2{margin:0;font-size:19px;font-weight:700;flex:1;min-width:0;line-height:1.5}
+  .year{
+    font-size:12.5px;color:var(--muted);border:1px solid var(--line-soft);
+    border-radius:2px;padding:1px 8px;white-space:nowrap;background:rgba(255,255,255,.35)
+  }
+  .dur{
+    font-size:12.5px;color:var(--gold);border:1px solid rgba(164,128,47,.38);
+    border-radius:2px;padding:1px 8px;white-space:nowrap;background:rgba(164,128,47,.08)
+  }
+  .teaser{margin:8px 0 0;font-size:14px;color:var(--ink-soft);line-height:1.8}
+  .acts{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:13px}
+  .btn{
+    display:flex;align-items:center;justify-content:center;gap:7px;
+    font-family:"Amiri",serif;font-size:14px;font-weight:700;text-decoration:none;
+    padding:10px 12px;border-radius:3px;border:1px solid var(--line);
+    color:var(--ink);background:rgba(255,255,255,.4);cursor:pointer;
+    transition:transform .12s ease,background .2s ease;
+  }
+  .btn:active{transform:scale(.98)}
+  .btn svg{width:16px;height:16px;flex:0 0 auto}
+  .btn.dl{color:var(--gold)}
+  .btn.wa{color:#1c4a2b;border-color:rgba(28,74,43,.28);background:rgba(37,211,102,.10)}
+  .player{position:relative;background:#141210;aspect-ratio:9/16;display:flex;justify-content:center;margin-top:14px;border:1px solid var(--line)}
+  video{width:100%;height:100%;object-fit:contain;background:#141210;display:block}
+
+  /* rule note */
+  .note{
+    margin-top:24px;padding:15px 16px;border:1px dashed rgba(164,128,47,.5);border-radius:3px;
+    background:rgba(255,255,255,.3);font-size:13px;color:var(--ink-soft);line-height:1.85;
+  }
+  .note b{display:block;color:var(--gold);font-size:12px;letter-spacing:.06em;margin-bottom:5px;font-weight:700}
+
+  /* share */
+  .share{margin-top:22px;text-align:center;padding:18px 16px;border:1px solid var(--line);border-radius:3px;background:rgba(255,255,255,.32)}
+  .share h3{margin:0 0 3px;font-size:17px;font-weight:700}
+  .share p{margin:0 0 14px;font-size:12.5px;color:var(--muted);font-family:"Amiri",serif}
+  .share .btn{width:100%;padding:12px;font-size:15px}
+  .share .btn + .btn{margin-top:9px}
+  .btn.primary{background:#1f1b16;border-color:#1f1b16;color:#f6efdf}
+  footer{text-align:center;color:var(--muted);font-size:12px;margin-top:30px}
+  footer .orn{font-size:9px;letter-spacing:.4em;margin-bottom:6px}
+  .toast{
+    position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+    background:#1f1b16;color:#f6efdf;font-size:13.5px;font-weight:700;
+    padding:11px 20px;border-radius:3px;opacity:0;pointer-events:none;
+    transition:opacity .22s ease,transform .22s ease;z-index:9;box-shadow:0 10px 30px -12px #000;
+  }
+  .toast.on{opacity:1;transform:translate(-50%,0)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="orn">◆ ◆ ◆</div>
+    <h1>مواقف</h1>
+    <p class="author">أحمد سلامه</p>
+    <div class="rule"></div>
+    <p class="tagline">من التاريخ الإسلامي، <b>في دقيقة</b>.</p>
+  </header>
+
+  <section class="ep" id="ep1" data-ep="1">
+    <div class="ep-top">
+      <span class="num">1</span>
+      <h2>عين جالوت وقطز</h2>
+      <span class="dur">1:44</span>
+    </div>
+    <p class="teaser">المغول عدّوا لحد فلسطين، وقف ليهم الجيش في عين جالوت.</p>
+    <div class="player"><video controls playsinline preload="metadata" poster="media/ep1.jpg" src="https://mawqif-series.surge.sh/media/ep1.mp4" title="عين جالوت وقطز"></video></div>
+    <div class="acts">
+      <a class="btn dl" href="https://mawqif-series.surge.sh/media/ep1.mp4" download="mawaqif-ep1.mp4">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 12 5 5 5-5"/><path d="M5 21h14"/></svg>
+        تحميل
+      </a>
+      <a class="btn wa" href="https://wa.me/?text=" data-share="عين جالوت وقطز · مواقف، أحمد سلامه">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+        شير
+      </a>
+    </div>
+  </section>
+
+  <section class="ep" id="ep2" data-ep="2">
+    <div class="ep-top">
+      <span class="num">2</span>
+      <h2>صلاح الدين ودخول القدس</h2>
+      <span class="dur">1:47</span>
+    </div>
+    <p class="teaser">بعد حطين، القدس رجعت من غير مذبحة.</p>
+    <div class="player"><video controls playsinline preload="metadata" poster="media/ep2.jpg" src="https://mawqif-series.surge.sh/media/ep2.mp4" title="صلاح الدين ودخول القدس"></video></div>
+    <div class="acts">
+      <a class="btn dl" href="https://mawqif-series.surge.sh/media/ep2.mp4" download="mawaqif-ep2.mp4">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 12 5 5 5-5"/><path d="M5 21h14"/></svg>
+        تحميل
+      </a>
+      <a class="btn wa" href="https://wa.me/?text=" data-share="صلاح الدين ودخول القدس · مواقف، أحمد سلامه">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+        شير
+      </a>
+    </div>
+  </section>
+
+  <section class="ep" id="ep3" data-ep="3">
+    <div class="ep-top">
+      <span class="num">3</span>
+      <h2>عمر بن عبد العزيز وأمانة المال</h2>
+      <span class="dur">1:38</span>
+    </div>
+    <p class="teaser">خليفة ما خدش من بيت المال حاجة، وردّ اللي أخده أهله.</p>
+    <div class="player"><video controls playsinline preload="metadata" poster="media/ep3.jpg" src="https://mawqif-series.surge.sh/media/ep3.mp4" title="عمر بن عبد العزيز وأمانة المال"></video></div>
+    <div class="acts">
+      <a class="btn dl" href="https://mawqif-series.surge.sh/media/ep3.mp4" download="mawaqif-ep3.mp4">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 12 5 5 5-5"/><path d="M5 21h14"/></svg>
+        تحميل
+      </a>
+      <a class="btn wa" href="https://wa.me/?text=" data-share="عمر بن عبد العزيز وأمانة المال · مواقف، أحمد سلامه">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+        شير
+      </a>
+    </div>
+  </section>
+
+  
+
+  <div class="note">
+    <b>ضابط السلسلة</b>
+    مفيش تجسيد لأي نبي، ولا لأي صحابي، ولا لأي واحد من العشرة المبشرين بالجنة. ومفيش أي وجوه للشخصيات في الصورة ولا في الرسم.
+  </div>
+
+  <section class="share">
+    <h3>ابعتها لحد</h3>
+    <p>لينك واحد للسلسلة — يفتح على أي موبايل من غير تطبيق.</p>
+    <a id="wa-main" class="btn primary" href="https://wa.me/">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+      شير على واتساب
+    </a>
+    <button id="copy" class="btn" type="button">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h8"/></svg>
+      انسخ اللينك
+    </button>
+  </section>
+
+  <footer>
+    <div class="orn">◆ ◆ ◆</div>
+    مواقف — أحمد سلامه
+  </footer>
+</div>
+
+<div class="toast" id="toast">اتنسخ اللينك</div>
+
+<script>
+(function(){
+  var PAGE_URL = "https://kazionat-tanta.github.io/mawqif-series/";
+  var TITLE = "مواقف — أحمد سلامه";
+  function wa(t){ return "https://wa.me/?text=" + encodeURIComponent(t); }
+
+  document.getElementById("wa-main").href = wa(TITLE + "\nمن التاريخ الإسلامي، في دقيقة.\n" + PAGE_URL);
+  var shares = document.querySelectorAll("[data-share]");
+  for (var i=0;i<shares.length;i++){
+    shares[i].href = wa(shares[i].getAttribute("data-share") + "\n" + PAGE_URL);
+  }
+
+  var toast = document.getElementById("toast"), t;
+  function showToast(m){ toast.textContent = m; toast.classList.add("on"); clearTimeout(t); t = setTimeout(function(){ toast.classList.remove("on"); }, 1900); }
+
+  document.getElementById("copy").addEventListener("click", function(){
+    var url = PAGE_URL;
+    function legacy(){
+      var ta = document.createElement("textarea");
+      ta.value = url; ta.setAttribute("readonly","");
+      ta.style.position="fixed"; ta.style.opacity="0";
+      document.body.appendChild(ta); ta.select(); ta.setSelectionRange(0,url.length);
+      try { document.execCommand("copy"); showToast("اتنسخ اللينك"); } catch(e){ showToast("انسخ اللينك من العنوان"); }
+      document.body.removeChild(ta);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast("اتنسخ اللينك"); }, legacy);
+    } else { legacy(); }
+  });
+})();
+</script>
+<!--gc-start-->
+<div style="text-align:center;font-size:11.5px;color:inherit;opacity:.55;padding:12px 0 4px"><span id="gc-visits"></span></div>
+<script data-goatcounter="https://ahmedsalama.goatcounter.com/count" data-goatcounter-settings='{"path":"/mawaqif"}' async src="//gc.zgo.at/count.js"></script>
+<script>
+(function(){
+  var el=document.getElementById('gc-visits'); if(!el) return;
+  try{
+    fetch('https://ahmedsalama.goatcounter.com/counter/'+encodeURIComponent('/mawqif-series')+'.json',{cache:'no-store'})
+      .then(function(r){ return r.json(); })
+      .then(function(d){
+        var n = d && (d.count !== undefined ? Number(d.count) : NaN);
+        if (isFinite(n) && n > 0) { try { el.textContent = n.toLocaleString('en-US') + ' زيارة'; } catch(e) { el.textContent = n + ' زيارة'; } }
+      })
+      .catch(function(){});
+  }catch(e){}
+})();
+</script>
+<!--gc-end-->
+</body>
+</html>
